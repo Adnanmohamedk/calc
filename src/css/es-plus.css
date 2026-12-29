@@ -1,0 +1,495 @@
+/* ============================================================
+   Casio fx-991ES PLUS (2nd Edition) — Authentic Hardware Skin
+   ============================================================ */
+
+.calc-esplus {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 20px 20px 30px 30px;
+  background: linear-gradient(180deg, #b8bec6 0%, #c8cdd4 14%, #a8b0ba 56%, #9098a3 100%);
+  padding: clamp(11px, 3.8vw, 17px) clamp(10px, 3.8vw, 17px) clamp(16px, 5vw, 22px);
+  box-shadow:
+    0 28px 56px rgba(15, 23, 42, 0.34),
+    0 8px 18px rgba(15, 23, 42, 0.22),
+    inset 0 2px 1px rgba(255, 255, 255, 0.65),
+    inset 0 -5px 10px rgba(0, 0, 0, 0.22);
+  border: 1.5px solid #6b7280;
+  user-select: none;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Subtle horizontal brushed metal texture */
+.calc-esplus::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+}
+
+/* Top Faceplate Header */
+.es-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.es-brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.es-brand {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #1f242d;
+  line-height: 1;
+  font-family: "Arial Black", Impact, sans-serif;
+}
+
+.es-model {
+  font-size: 12.5px;
+  font-weight: 700;
+  font-style: italic;
+  color: #252b36;
+  margin-top: 2px;
+}
+
+.es-subbrand {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #1f4f82;
+  margin-top: 1px;
+}
+
+.es-solar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.es-solar {
+  width: 96px;
+  height: 26px;
+  border-radius: 4px;
+  border: 2px solid #4c515c;
+  background: repeating-linear-gradient(
+    90deg,
+    #4c362e 0px,
+    #4c362e 21px,
+    #241712 21px,
+    #241712 23px
+  );
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+.es-two-way {
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #363d4a;
+}
+
+.es-edition-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8.5px;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 5px;
+  padding: 0 2px;
+}
+
+/* Dark Rounded LCD Bezel */
+.es-lcd-bezel {
+  background: linear-gradient(180deg, #2d3138 0%, #3d424b 100%);
+  border-radius: 10px 10px 16px 16px;
+  padding: 10px 11px 11px;
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.65),
+    0 1px 0 rgba(255, 255, 255, 0.45);
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.es-lcd {
+  background: linear-gradient(180deg, #c6d0b8 0%, #bcc6ad 100%);
+  border: 2px solid #4a5241;
+  border-radius: 5px;
+  height: 112px;
+  padding: 4px 8px 6px;
+  display: flex;
+  flex-direction: column;
+  color: #161b12;
+  font-family: "Courier New", Consolas, ui-monospace, monospace;
+  box-shadow: inset 0 2px 8px rgba(45, 55, 35, 0.28);
+  overflow: hidden;
+  position: relative;
+}
+
+/* LCD subtle dot pixel overlay */
+.es-lcd::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
+  background-size: 2px 2px;
+  pointer-events: none;
+}
+
+.es-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 8.5px;
+  font-weight: 800;
+  min-height: 14px;
+  border-bottom: 1px solid rgba(22, 27, 18, 0.14);
+  padding-bottom: 2px;
+  margin-bottom: 2px;
+  font-family: Arial, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.lcd-ind {
+  padding: 0 2px;
+  border-radius: 2px;
+  opacity: 0.14;
+  transition: opacity 0.1s ease;
+}
+.lcd-ind.on {
+  opacity: 1;
+}
+.lcd-ind.box-on {
+  opacity: 1;
+  background: #161b12;
+  color: #c6d0b8;
+}
+.lcd-ind-spacer {
+  flex: 1;
+}
+
+.es-screen-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.es-expr-line {
+  font-size: 15.5px;
+  font-weight: 600;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+.es-expr-line::-webkit-scrollbar { display: none; }
+
+.es-ans-line {
+  font-size: 19px;
+  font-weight: 800;
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  min-height: 34px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 1px;
+}
+.es-ans-line::-webkit-scrollbar { display: none; }
+
+.es-error-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4px 4px;
+  gap: 6px;
+}
+.es-error-title {
+  font-size: 16px;
+  font-weight: 900;
+}
+.es-error-hint {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* ====== ES PLUS KEYPAD ====== */
+.es-keypad {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Top control deck: SHIFT, ALPHA, REPLAY, MODE, ON */
+.es-top-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 6px clamp(3px, 1.2vw, 5px);
+  margin-bottom: 4px;
+}
+
+.es-dpad-slot {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Big iconic silver oval REPLAY button */
+.es-replay {
+  width: 78px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #eff2f6 0%, #c8ced6 50%, #9ea6b2 100%);
+  border: 2px solid #59606c;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.3),
+    inset 0 2px 3px rgba(255, 255, 255, 0.85),
+    inset 0 -3px 5px rgba(0, 0, 0, 0.18);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.es-replay-label {
+  font-size: 6.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #374151;
+  pointer-events: none;
+}
+.es-dpad-btn {
+  position: absolute;
+  border: none;
+  background: transparent;
+  color: #1f2937;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 6px;
+  line-height: 1;
+}
+.es-dpad-btn:hover { background: rgba(0, 0, 0, 0.08); }
+.es-dpad-btn:active { color: #000; transform: scale(0.9); }
+.es-dpad-up    { top: 2px; left: 50%; transform: translateX(-50%); }
+.es-dpad-down  { bottom: 2px; left: 50%; transform: translateX(-50%); }
+.es-dpad-left  { left: 2px; top: 50%; transform: translateY(-50%); }
+.es-dpad-right { right: 2px; top: 50%; transform: translateY(-50%); }
+.es-dpad-up:active    { transform: translateX(-50%) scale(0.9); }
+.es-dpad-down:active  { transform: translateX(-50%) scale(0.9); }
+.es-dpad-left:active  { transform: translateY(-50%) scale(0.9); }
+.es-dpad-right:active { transform: translateY(-50%) scale(0.9); }
+
+/* Key wrapper with Shift (yellow/gold) & Alpha (red) legend row */
+.calc-key-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1px;
+  min-width: 0;
+}
+
+.key-legend {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  min-height: 10px;
+  font-size: clamp(6.3px, 1.9vw, 7.5px);
+  font-weight: 800;
+  line-height: 1;
+  padding: 0 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.leg-s { color: #7c5600; text-shadow: 0 0.5px 0 rgba(255,255,255,0.45); }
+.leg-a { color: #991b1b; text-shadow: 0 0.5px 0 rgba(255,255,255,0.35); }
+.leg-c { color: #1e3a8a; }
+
+.es-sci-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px clamp(3px, 1.2vw, 5px);
+  margin-bottom: 6px;
+}
+
+.es-num-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px clamp(4px, 1.4vw, 6px);
+}
+
+/* ES PLUS Keycaps */
+.es-key {
+  border: 1px solid #3c424d;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.06s ease, box-shadow 0.06s ease, filter 0.08s ease;
+  position: relative;
+}
+
+.es-key:hover { filter: brightness(1.08); }
+.es-key:active, .es-key.pressed {
+  transform: translateY(1.5px);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Round utility keys (SHIFT, ALPHA, MODE, ON) */
+.es-key-util {
+  height: 22px;
+  border-radius: 99px;
+  font-size: 9px;
+  background: linear-gradient(180deg, #e7ebf0 0%, #c1c8d1 100%);
+  color: #111827;
+  box-shadow: 0 2.5px 0 #5b626e, 0 3px 4px rgba(0,0,0,0.22);
+}
+
+/* Dark small scientific keys */
+.es-key-sci {
+  height: 25px;
+  border-radius: 6px 6px 8px 8px;
+  font-size: 10.5px;
+  background: linear-gradient(180deg, #535a68 0%, #373c46 100%);
+  color: #f8fafc;
+  border-color: #252932;
+  box-shadow: 0 2.5px 0 #1f232b, 0 3px 4px rgba(0,0,0,0.24);
+}
+.es-key-sci.small-text { font-size: 9px; }
+
+/* White/Silver lower keypad */
+.es-key-num {
+  height: 35px;
+  border-radius: 7px 7px 11px 11px;
+  font-size: 16px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #fdfeff 0%, #e1e5eb 100%);
+  color: #111827;
+  border-color: #6b7280;
+  box-shadow: 0 3px 0 #59606d, 0 4px 6px rgba(0,0,0,0.22);
+}
+
+.es-key-op {
+  height: 35px;
+  border-radius: 7px 7px 11px 11px;
+  font-size: 17px;
+  font-weight: 700;
+  background: linear-gradient(180deg, #f3f5f8 0%, #d4d9e1 100%);
+  color: #111827;
+  border-color: #6b7280;
+  box-shadow: 0 3px 0 #59606d, 0 4px 6px rgba(0,0,0,0.22);
+}
+
+.es-key-accent {
+  height: 35px;
+  border-radius: 7px 7px 11px 11px;
+  font-size: 12.5px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #3b6fd6 0%, #244ea3 100%);
+  color: #ffffff;
+  border-color: #173573;
+  box-shadow: 0 3px 0 #142c5f, 0 4px 6px rgba(0,0,0,0.25);
+}
+
+.es-key-num.small-text,
+.es-key-op.small-text {
+  font-size: 12px;
+}
+
+.es-key.shift-active {
+  box-shadow: 0 0 0 2px #f59e0b, 0 2px 0 #5b626e !important;
+  background: linear-gradient(180deg, #fef08a 0%, #eab308 100%);
+}
+.es-key.alpha-active {
+  box-shadow: 0 0 0 2px #ef4444, 0 2px 0 #5b626e !important;
+  background: linear-gradient(180deg, #fecaca 0%, #ef4444 100%);
+  color: #fff;
+}
+
+/* Inline fraction graphic on keycap */
+.k-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 7.5px;
+  line-height: 1;
+}
+.k-frac span:first-child {
+  border-bottom: 1px solid currentColor;
+  padding: 0 2px 1px;
+}
+.k-frac span:last-child { padding-top: 1px; }
+
+/* Responsive ES PLUS scaling across phones, tablets, laptops & large PCs */
+@media (max-width: 375px) {
+  .es-brand { font-size: 16px; }
+  .es-model { font-size: 11px; }
+  .es-solar { width: 76px; height: 21px; }
+  .es-lcd-bezel { padding: 7px 8px 8px; margin-bottom: 9px; }
+  .es-lcd { height: 98px; padding: 3px 6px 5px; }
+  .es-expr-line { font-size: 14px; min-height: 32px; }
+  .es-ans-line { font-size: 16.5px; min-height: 30px; }
+  .es-replay { width: 64px; height: 48px; }
+  .es-replay-label { font-size: 5.5px; }
+  .es-key-sci { height: 24px; font-size: 9.5px; }
+  .es-key-sci.small-text { font-size: 8px; }
+  .es-key-num, .es-key-op { height: 34px; font-size: 15px; }
+  .es-key-accent { height: 34px; font-size: 11.5px; }
+}
+
+@media (min-width: 1280px) and (min-height: 760px) {
+  .calc-esplus { max-width: 376px; }
+  .es-lcd { height: 118px; }
+  .es-key-sci { height: 27px; font-size: 11px; }
+  .es-key-num, .es-key-op, .es-key-accent { height: 38px; }
+}
+
+@media (min-width: 1600px) and (min-height: 860px) {
+  .calc-esplus { max-width: 398px; padding: 19px 19px 25px; }
+  .es-lcd { height: 126px; }
+  .es-expr-line { font-size: 17px; }
+  .es-ans-line { font-size: 21px; }
+  .es-key-sci { height: 29px; font-size: 11.5px; }
+  .es-key-num, .es-key-op, .es-key-accent { height: 41px; font-size: 17px; }
+  .es-key-accent { font-size: 13.5px; }
+}

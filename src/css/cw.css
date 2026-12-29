@@ -1,0 +1,476 @@
+/* ============================================================
+   Casio fx-991CW (ClassWiz) — Authentic Hardware Skin
+   ============================================================ */
+
+.calc-cw {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 16px 16px 26px 26px;
+  background: linear-gradient(180deg, #2b2e34 0%, #202328 50%, #17191d 100%);
+  padding: clamp(11px, 3.8vw, 17px) clamp(10px, 3.8vw, 17px) clamp(16px, 5vw, 22px);
+  box-shadow:
+    0 28px 58px rgba(0, 0, 0, 0.48),
+    0 8px 18px rgba(0, 0, 0, 0.30),
+    inset 0 1px 1px rgba(255, 255, 255, 0.14),
+    inset 0 -5px 10px rgba(0, 0, 0, 0.45);
+  border: 1.5px solid #0d0f12;
+  user-select: none;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Signature CW diagonal corner texture */
+.calc-cw::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 8px 8px;
+  pointer-events: none;
+}
+
+.cw-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 7px;
+  position: relative;
+  z-index: 1;
+}
+
+.cw-brand {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  color: #f3f4f6;
+  line-height: 1;
+  font-family: "Arial Black", Impact, sans-serif;
+}
+
+.cw-model-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.cw-model {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #e5e7eb;
+}
+
+.cw-subbrand {
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #9ca3af;
+}
+
+.cw-solar {
+  width: 88px;
+  height: 22px;
+  border-radius: 3px;
+  border: 1.5px solid #0b0c0e;
+  background: repeating-linear-gradient(
+    90deg,
+    #3d2e28 0px,
+    #3d2e28 19px,
+    #1c1310 19px,
+    #1c1310 21px
+  );
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* High-res 4-gradation ClassWiz LCD */
+.cw-lcd-bezel {
+  background: #0f1114;
+  border-radius: 9px 9px 14px 14px;
+  padding: 9px 10px 10px;
+  box-shadow: inset 0 2px 7px rgba(0, 0, 0, 0.85), 0 1px 0 rgba(255, 255, 255, 0.08);
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.cw-lcd {
+  background: linear-gradient(180deg, #e7ebe7 0%, #dce1dc 100%);
+  border: 2px solid #2b302c;
+  border-radius: 4px;
+  height: 126px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  color: #111512;
+  font-family: "Segoe UI", Consolas, ui-monospace, monospace;
+  box-shadow: inset 0 1px 6px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  position: relative;
+}
+
+.cw-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 8.5px;
+  font-weight: 700;
+  min-height: 16px;
+  padding: 1px 7px;
+  background: #cfd5cf;
+  border-bottom: 1px solid #9ea69e;
+  color: #1a1f1b;
+}
+
+.cw-status .lcd-ind.box-on {
+  background: #1a1f1b;
+  color: #e7ebe7;
+}
+
+.cw-screen-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4px 8px 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cw-expr-line {
+  font-size: 16px;
+  font-weight: 600;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+.cw-expr-line::-webkit-scrollbar { display: none; }
+
+.cw-ans-line {
+  font-size: 20px;
+  font-weight: 800;
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  min-height: 36px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.cw-ans-line::-webkit-scrollbar { display: none; }
+
+/* ClassWiz Icon HOME Menu */
+.cw-home-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.cw-home-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 2px 1px;
+}
+
+.cw-app-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  border-radius: 4px;
+  border: 1px solid #b3bbb4;
+  background: #eef1ee;
+  color: #202521;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  gap: 1px;
+}
+.cw-app-tile small {
+  font-size: 6.2px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.cw-app-tile.selected,
+.cw-app-tile:hover {
+  background: #1b201c;
+  color: #f0f3f0;
+  border-color: #111;
+}
+
+.cw-home-caption {
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 800;
+  border-top: 1px solid #9ea69e;
+  padding-top: 2px;
+  background: #d2d8d2;
+  margin: 0 -8px -6px;
+  padding: 3px 6px;
+}
+
+/* ====== CW KEYPAD ====== */
+.cw-keypad {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cw-nav-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr) minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 6px clamp(4px, 1.8vw, 8px);
+  margin-bottom: 5px;
+}
+
+.cw-dpad-slot {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Signature CW Circular D-Pad with white/silver center OK button */
+.cw-dpad {
+  width: 98px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #434851 0%, #2d3138 100%);
+  border: 2px solid #0d0e11;
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.5),
+    inset 0 2px 2px rgba(255, 255, 255, 0.14);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cw-dpad-btn {
+  position: absolute;
+  border: none;
+  background: transparent;
+  color: #e5e7eb;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+  line-height: 1;
+}
+.cw-dpad-btn:hover { background: rgba(255, 255, 255, 0.12); }
+.cw-dpad-up    { top: 2px; left: 50%; transform: translateX(-50%); }
+.cw-dpad-down  { bottom: 2px; left: 50%; transform: translateX(-50%); }
+.cw-dpad-left  { left: 3px; top: 50%; transform: translateY(-50%); }
+.cw-dpad-right { right: 3px; top: 50%; transform: translateY(-50%); }
+
+.cw-ok-btn {
+  width: 36px;
+  height: 27px;
+  border-radius: 50%;
+  border: 1.5px solid #14171c;
+  background: linear-gradient(180deg, #f3f4f6 0%, #cfd4dc 100%);
+  color: #111827;
+  font-size: 10px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.45), inset 0 1px 1px #fff;
+  z-index: 2;
+}
+.cw-ok-btn:hover { filter: brightness(1.06); }
+.cw-ok-btn:active { transform: scale(0.94); }
+
+/* Legends */
+.calc-cw .leg-s { color: #fbbf24; text-shadow: none; font-size: 7px; }
+.calc-cw .leg-a { color: #9ca3af; text-shadow: none; font-size: 7px; }
+
+.cw-meta-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(3px, 1.2vw, 5px);
+  margin-bottom: 3px;
+}
+
+.cw-sci-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px clamp(3px, 1.2vw, 5px);
+  margin-bottom: 6px;
+}
+
+.cw-num-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px clamp(4px, 1.4vw, 6px);
+}
+
+/* Signature rounded pill/pebble keys of ClassWiz CW */
+.cw-key {
+  border: 1px solid #0e1013;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.06s ease, box-shadow 0.06s ease, filter 0.08s ease;
+}
+.cw-key:hover { filter: brightness(1.12); }
+.cw-key:active, .cw-key.pressed {
+  transform: translateY(1.5px);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5) !important;
+}
+
+.cw-key-nav {
+  height: 24px;
+  border-radius: 99px;
+  font-size: 9px;
+  font-weight: 800;
+  white-space: nowrap;
+  padding: 0 4px;
+  background: linear-gradient(180deg, #4b5059 0%, #32363e 100%);
+  color: #f3f4f6;
+  box-shadow: 0 2.5px 0 #111317, 0 3px 4px rgba(0,0,0,0.38);
+}
+
+.cw-key-on {
+  background: linear-gradient(180deg, #3c4047 0%, #24272c 100%);
+  color: #f3f4f6;
+  border-color: #4f5560;
+}
+
+.cw-key-home {
+  background: linear-gradient(180deg, #e5e7eb 0%, #bfc5ce 100%);
+  color: #111827;
+  box-shadow: 0 2.5px 0 #111317, 0 3px 4px rgba(0,0,0,0.38);
+}
+
+.cw-key-meta {
+  height: 24px;
+  border-radius: 99px;
+  font-size: 8.2px;
+  font-weight: 800;
+  white-space: nowrap;
+  padding: 0 2px;
+  background: linear-gradient(180deg, #565c66 0%, #3c4149 100%);
+  color: #f9fafb;
+  box-shadow: 0 2.5px 0 #111317, 0 3px 4px rgba(0,0,0,0.38);
+}
+
+.cw-key-sci {
+  height: 25px;
+  border-radius: 99px;
+  font-size: 10px;
+  background: linear-gradient(180deg, #3a3e46 0%, #25282e 100%);
+  color: #f3f4f6;
+  box-shadow: 0 2.5px 0 #0d0e11, 0 3px 4px rgba(0,0,0,0.4);
+}
+.cw-key-sci.small-text { font-size: 8.5px; }
+
+.cw-key-num {
+  height: 35px;
+  border-radius: 99px;
+  font-size: 16px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #e5e7eb 0%, #c1c6ce 100%);
+  color: #111827;
+  border-color: #181b20;
+  box-shadow: 0 3px 0 #0e1013, 0 4px 6px rgba(0,0,0,0.4);
+}
+
+.cw-key-op {
+  height: 35px;
+  border-radius: 99px;
+  font-size: 17px;
+  font-weight: 700;
+  background: linear-gradient(180deg, #4b5059 0%, #32363d 100%);
+  color: #f9fafb;
+  border-color: #0e1013;
+  box-shadow: 0 3px 0 #0e1013, 0 4px 6px rgba(0,0,0,0.4);
+}
+
+.cw-key-exe {
+  height: 35px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 900;
+  background: linear-gradient(180deg, #f9fafb 0%, #d1d5db 100%);
+  color: #111827;
+  border-color: #111317;
+  box-shadow: 0 3px 0 #0a0c0e, 0 4px 6px rgba(0,0,0,0.42);
+}
+
+.cw-key-accent {
+  height: 35px;
+  border-radius: 99px;
+  font-size: 11.5px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #646b77 0%, #454a54 100%);
+  color: #ffffff;
+  border-color: #101216;
+  box-shadow: 0 3px 0 #0d0e11, 0 4px 6px rgba(0,0,0,0.42);
+}
+
+.cw-key-num.small-text,
+.cw-key-op.small-text { font-size: 10.5px; }
+
+.cw-key.shift-active {
+  box-shadow: 0 0 0 2px #fbbf24, 0 2px 0 #111317 !important;
+  background: linear-gradient(180deg, #fde047 0%, #d97706 100%);
+  color: #111827;
+}
+
+/* Responsive CW scaling across phones, tablets, laptops & large PCs */
+@media (max-width: 375px) {
+  .cw-brand { font-size: 16px; }
+  .cw-model { font-size: 11px; }
+  .cw-solar { width: 72px; height: 19px; }
+  .cw-lcd-bezel { padding: 7px 7px 8px; margin-bottom: 9px; }
+  .cw-lcd { height: 112px; }
+  .cw-expr-line { font-size: 14.5px; min-height: 32px; }
+  .cw-ans-line { font-size: 17px; min-height: 30px; }
+  .cw-dpad { width: 82px; height: 58px; }
+  .cw-ok-btn { width: 32px; height: 23px; font-size: 9px; }
+  .cw-key-nav { font-size: 7.8px; height: 23px; }
+  .cw-key-meta { font-size: 7px; height: 23px; }
+  .cw-key-sci { height: 24px; font-size: 9.2px; }
+  .cw-key-sci.small-text { font-size: 7.8px; }
+  .cw-key-num, .cw-key-op { height: 34px; font-size: 15px; }
+  .cw-key-exe, .cw-key-accent { height: 34px; font-size: 11px; }
+  .cw-app-tile { height: 30px; font-size: 10px; }
+}
+
+@media (min-width: 1280px) and (min-height: 760px) {
+  .calc-cw { max-width: 376px; }
+  .cw-lcd { height: 132px; }
+  .cw-key-meta { height: 26px; font-size: 8.8px; }
+  .cw-key-sci { height: 27px; font-size: 10.5px; }
+  .cw-key-num, .cw-key-op, .cw-key-exe, .cw-key-accent { height: 38px; }
+}
+
+@media (min-width: 1600px) and (min-height: 860px) {
+  .calc-cw { max-width: 398px; padding: 19px 19px 25px; }
+  .cw-lcd { height: 142px; }
+  .cw-expr-line { font-size: 17.5px; }
+  .cw-ans-line { font-size: 22px; }
+  .cw-dpad { width: 108px; height: 76px; }
+  .cw-ok-btn { width: 40px; height: 30px; font-size: 11px; }
+  .cw-key-meta { height: 28px; font-size: 9.2px; }
+  .cw-key-sci { height: 29px; font-size: 11.2px; }
+  .cw-key-num, .cw-key-op, .cw-key-exe, .cw-key-accent { height: 41px; font-size: 17px; }
+  .cw-key-exe { font-size: 13px; }
+  .cw-key-accent { font-size: 12.5px; }
+}
