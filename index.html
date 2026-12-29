@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#eef1f5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Casio Scientific Calculator Lab — ES PLUS, MS &amp; CW</title>
+  <link rel="stylesheet" href="src/css/main.css">
+  <link rel="stylesheet" href="src/css/es-plus.css">
+  <link rel="stylesheet" href="src/css/ms.css">
+  <link rel="stylesheet" href="src/css/cw.css">
+</head>
+<body class="theme-light">
+  <!-- ====== LANDING / MODEL SELECTOR ====== -->
+  <section id="landing-view" class="landing-view" aria-label="Choose a Casio calculator model">
+    <div class="landing-bg-grid" aria-hidden="true"></div>
+    <header class="landing-header">
+      <div class="brand-badge">
+        <span class="brand-dot"></span>
+        <span>Educational Scientific Calculator Simulator</span>
+      </div>
+      <h1 class="landing-title">Which Casio calculator do you want to use?</h1>
+      <p class="landing-subtitle">
+        Practice with authentic interfaces, real button layouts, SHIFT/ALPHA legends, and exact Natural Textbook or 2-line displays — directly in your browser with zero setup.
+      </p>
+    </header>
+
+    <div class="model-grid" role="list">
+      <!-- ES PLUS Card -->
+      <article class="model-card" role="listitem" data-select-model="esplus" tabindex="0">
+        <div class="model-preview preview-esplus" aria-hidden="true">
+          <div class="mini-body mini-esplus">
+            <div class="mini-top-row">
+              <span class="mini-brand">CASIO</span>
+              <span class="mini-solar"></span>
+            </div>
+            <div class="mini-model-tag">fx-991ES PLUS</div>
+            <div class="mini-lcd mini-lcd-esplus">
+              <div class="mini-lcd-status">D &nbsp; Math</div>
+              <div class="mini-lcd-expr">
+                <span class="mini-frac"><span>3</span><span>4</span></span> + √<span class="mini-rad">2</span>
+              </div>
+              <div class="mini-lcd-ans">
+                <span class="mini-frac"><span>3+4√<span class="mini-rad">2</span></span><span>4</span></span>
+              </div>
+            </div>
+            <div class="mini-pad">
+              <span class="mini-dot-y"></span>
+              <span class="mini-dot-r"></span>
+              <span class="mini-dpad"></span>
+              <span class="mini-dot-g"></span>
+              <span class="mini-dot-g"></span>
+            </div>
+            <div class="mini-keys-grid">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="ak"></span><span class="ak"></span>
+              <span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="wk"></span>
+            </div>
+          </div>
+        </div>
+        <div class="model-card-body">
+          <div class="model-card-head">
+            <h2>Casio fx-991ES PLUS</h2>
+            <span class="model-pill pill-esplus">2nd Edition</span>
+          </div>
+          <p class="model-tagline">Natural-V.P.A.M. Textbook Display</p>
+          <ul class="model-features">
+            <li>Stacked fractions, roots, integrals &amp; Σ templates</li>
+            <li>Yellow SHIFT &amp; red ALPHA legends on metallic body</li>
+            <li>S⇔D toggle, CALC, SOLVE, EQN, MATRIX, VECTOR, STAT</li>
+          </ul>
+          <button type="button" class="model-cta cta-esplus">Open ES PLUS</button>
+        </div>
+      </article>
+
+      <!-- MS Card -->
+      <article class="model-card" role="listitem" data-select-model="ms" tabindex="0">
+        <div class="model-preview preview-ms" aria-hidden="true">
+          <div class="mini-body mini-ms">
+            <div class="mini-top-row">
+              <span class="mini-brand">CASIO</span>
+              <span class="mini-solar"></span>
+            </div>
+            <div class="mini-model-tag">fx-991MS</div>
+            <div class="mini-lcd mini-lcd-ms">
+              <div class="mini-lcd-status">D &nbsp; &nbsp; &nbsp; &nbsp;</div>
+              <div class="mini-lcd-expr mini-ms-top">3⌟4 + √2</div>
+              <div class="mini-lcd-ans mini-ms-bot">2.164213562</div>
+            </div>
+            <div class="mini-pad">
+              <span class="mini-dot-y"></span>
+              <span class="mini-dot-r"></span>
+              <span class="mini-dpad-ms"></span>
+              <span class="mini-dot-g"></span>
+              <span class="mini-dot-g"></span>
+            </div>
+            <div class="mini-keys-grid">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="ok"></span><span class="ok"></span>
+              <span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="wk"></span><span class="wk"></span>
+            </div>
+          </div>
+        </div>
+        <div class="model-card-body">
+          <div class="model-card-head">
+            <h2>Casio fx-991MS</h2>
+            <span class="model-pill pill-ms">S-V.P.A.M.</span>
+          </div>
+          <p class="model-tagline">Classic 2-Line Dot-Matrix + 7-Segment Display</p>
+          <ul class="model-features">
+            <li>Authentic ⌟ fraction display &amp; classic 7-segment result row</li>
+            <li>Dark slate body with orange DEL/AC keys &amp; EXP key</li>
+            <li>SD, REG, EQN, BASE, CMPLX, MAT, VCT modes</li>
+          </ul>
+          <button type="button" class="model-cta cta-ms">Open MS</button>
+        </div>
+      </article>
+
+      <!-- CW Card -->
+      <article class="model-card" role="listitem" data-select-model="cw" tabindex="0">
+        <div class="model-preview preview-cw" aria-hidden="true">
+          <div class="mini-body mini-cw">
+            <div class="mini-top-row">
+              <span class="mini-brand">CASIO</span>
+              <span class="mini-solar"></span>
+            </div>
+            <div class="mini-model-tag">fx-991CW <small>CLASSWIZ</small></div>
+            <div class="mini-lcd mini-lcd-cw">
+              <div class="mini-lcd-status cw-bar">D &nbsp; Math ▲▼</div>
+              <div class="mini-cw-home">
+                <span class="cw-ic active"></span>
+                <span class="cw-ic"></span>
+                <span class="cw-ic"></span>
+                <span class="cw-ic"></span>
+              </div>
+              <div class="mini-cw-cap">Calculate</div>
+            </div>
+            <div class="mini-pad mini-pad-cw">
+              <span class="cw-pill-btn"></span>
+              <span class="cw-dpad"><span class="cw-ok"></span></span>
+              <span class="cw-pill-btn"></span>
+            </div>
+            <div class="mini-keys-grid cw-grid">
+              <span class="ck"></span><span class="ck"></span><span class="ck"></span><span class="ck"></span><span class="ck"></span>
+              <span class="ck"></span><span class="ck"></span><span class="ck"></span><span class="ck"></span><span class="ck"></span>
+              <span class="cwk"></span><span class="cwk"></span><span class="cwk"></span><span class="ck"></span><span class="ck"></span>
+              <span class="cwk"></span><span class="cwk"></span><span class="cwk"></span><span class="cwk"></span><span class="cek"></span>
+            </div>
+          </div>
+        </div>
+        <div class="model-card-body">
+          <div class="model-card-head">
+            <h2>Casio fx-991CW</h2>
+            <span class="model-pill pill-cw">ClassWiz</span>
+          </div>
+          <p class="model-tagline">High-Resolution 4-Gradation Menu Display</p>
+          <ul class="model-features">
+            <li>Icon-based HOME apps, SETTINGS, CATALOG &amp; TOOLS menus</li>
+            <li>Dedicated VARIABLE, f(x), FORMAT, OK, BACK &amp; EXE keys</li>
+            <li>Clean matte graphite rounded-key ClassWiz hardware design</li>
+          </ul>
+          <button type="button" class="model-cta cta-cw">Open CW</button>
+        </div>
+      </article>
+    </div>
+
+    <footer class="landing-footer">
+      <p>
+        Built purely with HTML, CSS &amp; vanilla JavaScript for educational study &amp; exam practice. No external libraries or internet required.
+        <span class="disclaimer">Unofficial simulator — Casio® is a trademark of Casio Computer Co., Ltd.</span>
+      </p>
+    </footer>
+  </section>
+
+  <!-- ====== WORKSPACE / CALCULATOR VIEW ====== -->
+  <section id="workspace-view" class="workspace-view hidden" aria-label="Calculator Workspace">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" id="btn-back-home" class="tb-btn" title="Choose a different calculator">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          <span>Models</span>
+        </button>
+        <div class="model-switcher" role="tablist" aria-label="Switch calculator model">
+          <button type="button" role="tab" class="switch-tab" data-switch="esplus">ES PLUS</button>
+          <button type="button" role="tab" class="switch-tab" data-switch="ms">MS</button>
+          <button type="button" role="tab" class="switch-tab" data-switch="cw">CW</button>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <span id="active-model-label" class="active-model-label">fx-991ES PLUS</span>
+        <span id="active-mode-badge" class="active-mode-badge">COMP</span>
+      </div>
+
+      <div class="topbar-right">
+        <button type="button" id="btn-toggle-guide" class="tb-btn tb-toggle" title="Toggle Student Key Guide &amp; Examples" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Guide</span>
+        </button>
+        <button type="button" id="btn-toggle-history" class="tb-btn tb-toggle" title="Toggle Calculation History" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+          <span>History</span>
+        </button>
+        <button type="button" id="btn-toggle-sound" class="tb-btn tb-icon" title="Toggle subtle key click sound" aria-pressed="true">
+          <svg id="icon-sound-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <svg id="icon-sound-off" class="hidden" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        </button>
+        <button type="button" id="btn-toggle-theme" class="tb-btn tb-icon" title="Toggle light/dark desk theme">
+          <svg id="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="icon-sun" class="hidden" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Stage -->
+    <main class="workspace-stage">
+      <!-- Calculator Mount -->
+      <div class="calc-stage">
+        <div id="calculator-mount" class="calculator-mount"></div>
+        <div id="last-key-toast" class="last-key-toast" aria-live="polite"></div>
+        <div class="kb-hint">
+          <span>Tip: Use your physical keyboard too</span>
+          <span><kbd>0-9</kbd> <kbd>+ - * /</kbd> <kbd>Enter</kbd> <kbd>Backspace</kbd> <kbd>Esc</kbd> <kbd>← → ↑ ↓</kbd></span>
+        </div>
+      </div>
+
+      <!-- Right Side Drawer / Mobile Bottom Sheet -->
+      <div id="side-backdrop" class="side-backdrop hidden" aria-hidden="true"></div>
+      <aside id="side-panel" class="side-panel hidden" aria-label="Educational guide and history">
+        <div class="side-panel-tabs">
+          <button type="button" class="side-tab active" data-side-tab="guide">Student Guide</button>
+          <button type="button" class="side-tab" data-side-tab="history">History</button>
+          <button type="button" class="side-tab" data-side-tab="memory">Memory</button>
+          <button type="button" id="btn-close-panel" class="side-close" aria-label="Close side panel">×</button>
+        </div>
+
+        <div id="panel-guide" class="side-content"></div>
+
+        <div id="panel-history" class="side-content hidden">
+          <div class="panel-header-row">
+            <h3>Calculation Tape</h3>
+            <button type="button" id="btn-clear-history" class="mini-action-btn">Clear</button>
+          </div>
+          <div id="history-list" class="history-list">
+            <p class="empty-msg">No calculations yet. Try an expression on the calculator!</p>
+          </div>
+        </div>
+
+        <div id="panel-memory" class="side-content hidden">
+          <div class="panel-header-row">
+            <h3>Variables &amp; Memory</h3>
+            <button type="button" id="btn-clear-memory" class="mini-action-btn">Reset All</button>
+          </div>
+          <div id="memory-grid" class="memory-grid"></div>
+        </div>
+      </aside>
+    </main>
+  </section>
+
+  <!-- Zero-dependency scripts (classic script tags so file:// works directly!) -->
+  <script src="src/js/audio.js"></script>
+  <script src="src/js/exact.js"></script>
+  <script src="src/js/expression.js"></script>
+  <script src="src/js/engine.js"></script>
+  <script src="src/js/modes.js"></script>
+  <script src="src/js/models.js"></script>
+  <script src="src/js/guide.js"></script>
+  <script src="src/js/app.js"></script>
+</body>
+</html>
